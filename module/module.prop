@@ -1,0 +1,6 @@
+id=telemetry_remove_zte
+name=ZTE MyOS Telemetry Remove
+version=v1.0
+versionCode=1
+author=helloworldpxy
+description=Systemless-remove ZTE/Unisoc MyOS carrier telemetry & phone-home packages (EROFS-safe). Tested on ZTE 7552N MyOS 13.0.18.
