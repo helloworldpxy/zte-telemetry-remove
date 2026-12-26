@@ -1,0 +1,39 @@
+# ZTE MyOS Telemetry Remove
+# Copyright (c) 2026 helloworldpxy
+# SPDX-License-Identifier: LicenseRef-MITNC-1.1
+REPLACE="
+/system/app/Analytics_ZTE
+/system/app/SaleInfoCollectSystem
+/system/app/AppFilter
+/system/app/NeoPush_ZTE
+/system/app/Traceur
+/system/app/flagreset
+/system/app/handservice_mfv_mfv6
+/system/app/vendorlogpermission
+/system/app/zteaccount_mfv
+/system/priv-app/CameraBurn
+/system/priv-app/DeviceStateReporter
+/system/priv-app/HaloBaseApp_Baidu
+/system/priv-app/RCSService
+/system/priv-app/RetrieveClient_mfv
+/system/priv-app/TencentNLP
+/system/priv-app/YuloreFramework
+/system/priv-app/ZBackupPlatService
+/system/priv-app/ZTEAfterSale
+/system/priv-app/ZteCloud
+/system/priv-app/ZteWindowReply_MFV
+/system/priv-app/aliveupdate_mfv
+/system/priv-app/dm_mfv
+/system/priv-app/heartyservice_mfv
+/system/priv-app/nps
+/system/priv-app/quickrt
+/system/priv-app/zdmDaemon_common
+/system/priv-app/zdmDaemon_install
+/system_ext/app/SelfRegister
+/system_ext/priv-app/OmacpPrebuilt
+/system_ext/priv-app/Srmi
+/system_ext/priv-app/StrategyProvider_mfv
+/system_ext/priv-app/ZteCloudUpdateProvider_mfv
+/vendor/app/LogManager
+/vendor/app/UASetting
+"
